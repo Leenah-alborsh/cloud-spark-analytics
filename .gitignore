@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+spark_jobs.zip
+config/cpds.env
+config/outputs.txt
+tests/out/
+tests/data/

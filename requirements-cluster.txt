@@ -1,0 +1,4 @@
+# Spark nodes (installed by infra/node_userdata.sh)
+pyspark==3.5.10
+numpy==2.4.6
+boto3==1.44.20
