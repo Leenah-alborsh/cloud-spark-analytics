@@ -1,0 +1,5 @@
+# Web server (Python 3.11 on Amazon Linux 2023). Versions tested together.
+streamlit==1.68.0
+boto3==1.44.20
+pandas==3.1.2
+pyarrow==26.0.1
