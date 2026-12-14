@@ -98,13 +98,13 @@ NYC Taxi and Limousine Commission — Yellow Taxi Trip Records, 2024.
 
 <p align="center">
   <a href="https://github.com/Leenah-alborsh">
-    <img src="https://img.shields.io/badge/Member%201-172c46?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Leenah%20Alborsh%201-172c46?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://github.com/farahabuassi17">
-    <img src="https://img.shields.io/badge/Member%202-172c46?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Farah%20Abuassi%202-172c46?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://github.com/SabahFad">
-    <img src="https://img.shields.io/badge/Member%203-172c46?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Sabah%20Fadous%203-172c46?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
