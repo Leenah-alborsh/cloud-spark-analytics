@@ -124,4 +124,4 @@ Cloud and Distributed Systems — SICT 4313
 
 ---
 
-*Turning Big Data into Meaningful Insights.*
+*Transforming Big Data into Actionable Insights through Cloud Computing and Apache Spark.*
